@@ -1,0 +1,74 @@
+# Media Kit
+
+**Baixe e converta mídia no Mac, sem complicação.** Feito para quem trabalha com foto e vídeo.
+*Download and convert media on your Mac, the easy way. [English below](#english).*
+
+- **Baixar:** cole um link do YouTube, Instagram, TikTok e [muitos outros sites](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md) e salve como:
+  - Vídeo MP4 (H.264) — abre em qualquer editor (Premiere, Final Cut, DaVinci, CapCut)
+  - Vídeo na melhor qualidade (até 4K)
+  - Só o áudio, em MP3 ou WAV
+- **Converter:** arraste arquivos para a janela (ou para o ícone no Dock):
+  - Fotos: HEIC do iPhone, RAW, PNG, TIFF… → **JPEG** ou **PNG** (mantém os metadados)
+  - Áudio: WAV, AIFF, M4A, FLAC… → **MP3 320 kbps**, **WAV 24 bits/48 kHz** ou **M4A**
+  - Vídeo: MOV, MKV, AVI… → **MP4 H.264**, **ProRes Proxy** (para edição) ou só o áudio
+  - O arquivo convertido fica ao lado do original; nada é enviado para a internet.
+
+## Requisitos
+
+- macOS 14 (Sonoma) ou mais novo, em Mac com Apple silicon (M1 ou mais novo).
+
+## Como instalar
+
+Ainda não há versão pronta para baixar; por enquanto, compile a partir do código
+(precisa só das Command Line Tools: `xcode-select --install`):
+
+```bash
+git clone <endereço deste repositório>
+cd MediaKit
+./scripts/build-app.sh
+open "build/Media Kit.app"
+```
+
+Na primeira abertura, o Media Kit baixa as ferramentas que usa (cerca de 140 MB) das fontes oficiais
+e confere o SHA-256 de cada arquivo antes de instalar.
+
+## Como funciona
+
+O Media Kit é uma interface simples para ferramentas livres consagradas:
+
+| Ferramenta | Para quê | De onde vem |
+|---|---|---|
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | baixar vídeos | release oficial no GitHub, conferida com o `SHA2-256SUMS` da própria release |
+| [ffmpeg / ffprobe](https://ffmpeg.org) | converter áudio e vídeo | build para Apple silicon de [Martin Riedl](https://ffmpeg.martin-riedl.de), versão fixa com SHA-256 no código |
+| [deno](https://github.com/denoland/deno) | permite ao yt-dlp ler o YouTube | release oficial no GitHub, versão fixa com SHA-256 no código |
+| macOS (ImageIO) | converter fotos | já vem no sistema |
+
+As ferramentas ficam em `~/Library/Application Support/MediaKit/bin`. Se um site parar de funcionar,
+use **Media Kit › Ajustes › Atualizar yt-dlp**.
+
+## Uso responsável
+
+Baixe apenas conteúdo seu, de domínio público ou que você tem permissão para usar.
+Respeite os direitos autorais e os termos de uso de cada site.
+
+## Licença
+
+MIT. As ferramentas externas têm suas próprias licenças (yt-dlp: Unlicense; ffmpeg: GPL; deno: MIT);
+elas não são distribuídas junto com o Media Kit, e sim baixadas pelo próprio usuário na primeira abertura.
+
+---
+
+## English
+
+Media Kit is a small native Mac app for people who work with photos and video:
+
+- **Download** from YouTube, Instagram, TikTok and many other sites as an editor-friendly MP4 (H.264),
+  best quality, or audio only (MP3/WAV).
+- **Convert** by drag and drop: iPhone HEIC/RAW photos to JPEG or PNG; audio to MP3, WAV or M4A;
+  video to MP4 (H.264), ProRes Proxy, or audio only. Files are converted locally, next to the originals.
+
+Requires macOS 14+ on Apple silicon. Build with `./scripts/build-app.sh` (Command Line Tools only).
+On first launch it downloads yt-dlp, ffmpeg/ffprobe and deno from their official sources and verifies
+each file's SHA-256. The interface follows your Mac's language (English or Brazilian Portuguese).
+
+Only download content you own or have permission to use. Licensed under MIT.

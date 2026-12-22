@@ -1,0 +1,59 @@
+/* Media Kit — português do Brasil */
+
+/* Abas */
+"Download" = "Baixar";
+"Convert" = "Converter";
+
+/* Baixar */
+"Paste a link from YouTube, Instagram, TikTok and many other sites." = "Cole um link do YouTube, Instagram, TikTok e muitos outros sites.";
+"Paste" = "Colar";
+"Save as" = "Salvar como";
+"Video MP4 (H.264, opens in any editor)" = "Vídeo MP4 (H.264, abre em qualquer editor)";
+"Video, best quality (may be 4K, VP9 or AV1)" = "Vídeo, melhor qualidade (pode ser 4K, VP9 ou AV1)";
+"Audio only, MP3" = "Só o áudio, MP3";
+"Audio only, WAV (for editing)" = "Só o áudio, WAV (para edição)";
+"Saving to %@" = "Salvando em %@";
+"Change…" = "Alterar…";
+"Clear finished" = "Limpar concluídos";
+"Your downloads will show up here." = "Seus downloads aparecem aqui.";
+"Finishing…" = "Finalizando…";
+"Done" = "Concluído";
+"Cancelled" = "Cancelado";
+"Cancel" = "Cancelar";
+"Show in Finder" = "Mostrar no Finder";
+"The download failed." = "O download falhou.";
+
+/* Converter */
+"Photos to" = "Fotos para";
+"Audio to" = "Áudio para";
+"Video to" = "Vídeo para";
+"WAV (24-bit, 48 kHz)" = "WAV (24 bits, 48 kHz)";
+"ProRes Proxy (for editing)" = "ProRes Proxy (para edição)";
+"Drop photos, audio or video here" = "Arraste fotos, áudios ou vídeos para cá";
+"Choose files…" = "Escolher arquivos…";
+"Not a photo, audio or video file: %@" = "Não é foto, áudio nem vídeo: %@";
+"Converted files are saved next to the originals." = "Os arquivos convertidos ficam ao lado dos originais.";
+"Waiting…" = "Aguardando…";
+"This file could not be read." = "Não foi possível ler este arquivo.";
+"The converted file could not be saved." = "Não foi possível salvar o arquivo convertido.";
+"The conversion failed." = "A conversão falhou.";
+
+/* Primeira abertura */
+"Welcome to Media Kit" = "Bem-vindo ao Media Kit";
+"Media Kit uses free, open-source tools to download and convert: yt-dlp, ffmpeg and deno. They are downloaded once (about 140 MB) from their official sources, and each file is checked before it is installed." = "O Media Kit usa ferramentas gratuitas e de código aberto para baixar e converter: yt-dlp, ffmpeg e deno. Elas são baixadas uma única vez (cerca de 140 MB) das fontes oficiais, e cada arquivo é verificado antes de ser instalado.";
+"Install tools" = "Instalar ferramentas";
+"Try again" = "Tentar de novo";
+"Downloading yt-dlp (1 of 4)…" = "Baixando yt-dlp (1 de 4)…";
+"Downloading ffmpeg (2 of 4)…" = "Baixando ffmpeg (2 de 4)…";
+"Downloading ffprobe (3 of 4)…" = "Baixando ffprobe (3 de 4)…";
+"Downloading deno (4 of 4)…" = "Baixando deno (4 de 4)…";
+"The download of %@ did not match its checksum, so it was not installed." = "O download de %@ não bateu com a verificação (checksum), então não foi instalado.";
+"Could not read the official checksum for yt-dlp." = "Não foi possível ler a verificação oficial do yt-dlp.";
+"Could not unpack %@." = "Não foi possível descompactar %@.";
+
+/* Ajustes */
+"Tools" = "Ferramentas";
+"Update yt-dlp" = "Atualizar yt-dlp";
+"yt-dlp is up to date (%@)." = "O yt-dlp está atualizado (%@).";
+"If a site stops working, updating yt-dlp usually fixes it." = "Se algum site parar de funcionar, atualizar o yt-dlp costuma resolver.";
+"Show tools folder" = "Mostrar pasta das ferramentas";
