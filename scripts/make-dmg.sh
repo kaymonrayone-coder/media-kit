@@ -4,7 +4,7 @@
 set -eu
 cd "$(dirname "$0")/.."
 
-VERSION="${VERSION:-0.1.0}"
+VERSION="${VERSION:-0.1.1}"
 export VERSION
 ./scripts/build-app.sh
 

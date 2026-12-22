@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/icon.png" width="128" alt="Media Kit"></p>
+
 # Media Kit
 
 **Baixe e converta mídia no Mac, sem complicação.** Feito para quem trabalha com foto e vídeo.
@@ -19,7 +21,7 @@
 
 ## Como instalar
 
-1. Baixe o **`MediaKit-0.1.0.dmg`** na página de [Releases](https://github.com/kaymonrayone-coder/media-kit/releases/latest).
+1. Baixe o **`MediaKit-0.1.1.dmg`** na página de [Releases](https://github.com/kaymonrayone-coder/media-kit/releases/latest).
 2. Abra o DMG e arraste o **Media Kit** para a pasta **Aplicativos**.
 3. **Primeira abertura:** o app ainda não é assinado com uma conta de desenvolvedor da Apple, então o macOS
    avisa que não pode verificá-lo. Para liberar (só uma vez):
@@ -28,10 +30,10 @@
 4. Na primeira abertura, o Media Kit baixa as ferramentas que usa (cerca de 140 MB) das fontes oficiais
    e confere o SHA-256 de cada arquivo antes de instalar.
 
-Quer conferir o download? O SHA-256 do DMG está na página da release (`MediaKit-0.1.0.dmg.sha256`):
+Quer conferir o download? O SHA-256 do DMG está na página da release (`MediaKit-0.1.1.dmg.sha256`):
 
 ```bash
-shasum -a 256 ~/Downloads/MediaKit-0.1.0.dmg
+shasum -a 256 ~/Downloads/MediaKit-0.1.1.dmg
 ```
 
 ### Compilar a partir do código
