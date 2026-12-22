@@ -19,18 +19,31 @@
 
 ## Como instalar
 
-Ainda não há versão pronta para baixar; por enquanto, compile a partir do código
-(precisa só das Command Line Tools: `xcode-select --install`):
+1. Baixe o **`MediaKit-0.1.0.dmg`** na página de [Releases](https://github.com/kaymonrayone-coder/media-kit/releases/latest).
+2. Abra o DMG e arraste o **Media Kit** para a pasta **Aplicativos**.
+3. **Primeira abertura:** o app ainda não é assinado com uma conta de desenvolvedor da Apple, então o macOS
+   avisa que não pode verificá-lo. Para liberar (só uma vez):
+   - Abra o Media Kit e feche o aviso.
+   - Vá em **Ajustes do Sistema › Privacidade e Segurança**, role até o fim e clique em **Abrir Mesmo Assim**.
+4. Na primeira abertura, o Media Kit baixa as ferramentas que usa (cerca de 140 MB) das fontes oficiais
+   e confere o SHA-256 de cada arquivo antes de instalar.
+
+Quer conferir o download? O SHA-256 do DMG está na página da release (`MediaKit-0.1.0.dmg.sha256`):
+
+```bash
+shasum -a 256 ~/Downloads/MediaKit-0.1.0.dmg
+```
+
+### Compilar a partir do código
+
+Precisa só das Command Line Tools (`xcode-select --install`):
 
 ```bash
 git clone https://github.com/kaymonrayone-coder/media-kit.git
 cd media-kit
-./scripts/build-app.sh
-open "build/Media Kit.app"
+./scripts/build-app.sh          # gera build/Media Kit.app
+./scripts/make-dmg.sh           # opcional: gera build/MediaKit-<versão>.dmg
 ```
-
-Na primeira abertura, o Media Kit baixa as ferramentas que usa (cerca de 140 MB) das fontes oficiais
-e confere o SHA-256 de cada arquivo antes de instalar.
 
 ## Como funciona
 
@@ -67,7 +80,10 @@ Media Kit is a small native Mac app for people who work with photos and video:
 - **Convert** by drag and drop: iPhone HEIC/RAW photos to JPEG or PNG; audio to MP3, WAV or M4A;
   video to MP4 (H.264), ProRes Proxy, or audio only. Files are converted locally, next to the originals.
 
-Requires macOS 14+ on Apple silicon. Build with `./scripts/build-app.sh` (Command Line Tools only).
+Requires macOS 14+ on Apple silicon. Download the DMG from
+[Releases](https://github.com/kaymonrayone-coder/media-kit/releases/latest) and drag the app to Applications.
+The app is not notarized yet: on first open, go to System Settings › Privacy & Security and click
+**Open Anyway**. To build from source: `./scripts/build-app.sh` (Command Line Tools only).
 On first launch it downloads yt-dlp, ffmpeg/ffprobe and deno from their official sources and verifies
 each file's SHA-256. The interface follows your Mac's language (English or Brazilian Portuguese).
 
