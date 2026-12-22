@@ -23,8 +23,8 @@ Ainda não há versão pronta para baixar; por enquanto, compile a partir do có
 (precisa só das Command Line Tools: `xcode-select --install`):
 
 ```bash
-git clone <endereço deste repositório>
-cd MediaKit
+git clone https://github.com/kaymonrayone-coder/media-kit.git
+cd media-kit
 ./scripts/build-app.sh
 open "build/Media Kit.app"
 ```
